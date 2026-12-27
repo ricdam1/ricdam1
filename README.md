@@ -1,4 +1,4 @@
-# Hi, I’m Heritage Oladele 👋
+# Hi, I’m Heritage Oladele
 
 **Electronic and Electrical Engineering graduate working across machine learning, embedded systems, telecommunications and renewable energy.**
 
