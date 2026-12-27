@@ -1,6 +1,6 @@
 # Hi, I’m Heritage Oladele 👋
 
-**Electronic and Electrical Engineering graduate (LAUTECH, Second Class Upper) working across machine learning, embedded systems, telecommunications and renewable energy.**
+**Electronic and Electrical Engineering graduate working across machine learning, embedded systems, telecommunications and renewable energy.**
 
 I like problems where software meets the physical world: sensors, motors, signals and power systems.
 
