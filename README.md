@@ -7,7 +7,7 @@ I like problems where software meets the physical world: sensors, motors, signal
 ## Featured Projects
 
 - **[MotorGuard](https://github.com/ricdam1/motorguard-ml):** predictive maintenance for industrial motors, using XGBoost, SHAP and Streamlit on the synthetic AI4I 2020 dataset.
- - **[Personal Finance Tracker](https://github.com/ricdam1/personal-finance-tracker):** command-line Python app that records income and expenses and summarises each month.
+- **[Personal Finance Tracker](https://github.com/ricdam1/personal-finance-tracker):** command-line Python app that records income and expenses and summarises each month.
 
 ## Skills
 
