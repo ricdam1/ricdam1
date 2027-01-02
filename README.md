@@ -8,6 +8,7 @@ I like problems where software meets the physical world: sensors, motors, signal
 
 - **[MotorGuard](https://github.com/ricdam1/motorguard-ml):** predictive maintenance for industrial motors, using XGBoost, SHAP and Streamlit on the synthetic AI4I 2020 dataset.
 - **[Personal Finance Tracker](https://github.com/ricdam1/personal-finance-tracker):** command-line Python app that records income and expenses and summarises each month.
+- **[Spectrum Sensing Analysis](https://github.com/ricdam1/spectrum-sensing-analysis):** MATLAB comparison of energy, eigenvalue and cyclostationary detection under Rayleigh fading, path loss and shadowing.
 
 ## Skills
 
